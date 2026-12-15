@@ -22,7 +22,7 @@ export const ExpenseReportCard = forwardRef<HTMLDivElement, ExpenseReportCardPro
       style={{ width: CARD_WIDTH, height: CARD_HEIGHT }}
       className="relative flex flex-col overflow-hidden bg-bone font-sans text-forest"
     >
-      <header className="flex items-center justify-between gap-[24px] bg-forest px-[56px] py-[28px]">
+      <header className="flex items-center justify-between gap-[24px] bg-sky px-[56px] py-[28px]">
         <BrandLogo className="h-[96px] w-auto shrink-0" />
         <div className="flex min-w-0 flex-col items-end gap-[8px] text-right">
           <p className="text-[44px] font-black uppercase leading-none tracking-[0.06em] text-lime">Egresos</p>
